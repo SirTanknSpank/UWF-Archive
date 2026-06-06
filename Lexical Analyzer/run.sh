@@ -1,0 +1,12 @@
+#!/bin/bash
+
+make clean
+make main
+./main a1
+./main a2
+./main a3
+./main a4
+./main a5
+./main a6
+./main a7
+./main a8

@@ -1,0 +1,3 @@
+Make sure all of the .c, .h, run.sh, and input files are in the same directory. Once done, type ./run.sh to run the program. The program will run 8 times, once for each input. To run the program without the script, type ./main <filename> where <filename> is the name of the input file without the brackets.	
+User Input: No extra user input is needed. The script will automatically run all of the necessary files.
+Output: The program will state the name of the file it is about to parse and then produce an output stating if it was valid or not. If valid, it will say it is done and make a list of all identifiers found within the process. If invalid, it will say what and where the error was. A screenshot of the program, with the script, is listed below.

@@ -1,4 +1,4 @@
-**# Running the Program**. Make sure all of the .java and .class files are in the same directory as run.bat. Clicking on run.bat should launch the command prompt with the programs open.
+**Running the Program**. Make sure all of the .java and .class files are in the same directory as run.bat. Clicking on run.bat should launch the command prompt with the programs open.
 
 User Input: The user will be able to interact with each client window when it opens. The server will respond to exactly three commands. These commands are case sensitive. Only the hello command has a space between the command and the name.
 
@@ -13,5 +13,5 @@ Unfortunately, the program is unfinished. The server will send updates to each c
 
 
 
-**# Output**: All output goes to the server console, or client consoles respectively. The server console output simply lists what commands it receives. 
+**Output**: All output goes to the server console, or client consoles respectively. The server console output simply lists what commands it receives. 
 
